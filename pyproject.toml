@@ -1,0 +1,22 @@
+[project]
+name = "vqcc-monotonic-improvement-graph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Y.H.Chen", email = "chenyinheng30@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "vqcc-comparison",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+vqcc-comparison = { git = "https://github.com/chenyinheng30/vqcc-comparison.git", rev = "v0.2.1" }
